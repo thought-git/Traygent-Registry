@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "fr-FR",
+  "display_name": "French",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "French UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "fr-FR",
+    "native_name": "Français",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

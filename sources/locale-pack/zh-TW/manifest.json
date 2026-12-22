@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "zh-TW",
+  "display_name": "Traditional Chinese",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "Traditional Chinese (Taiwan) UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "zh-TW",
+    "native_name": "繁體中文",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "es-ES",
+  "display_name": "Spanish",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "Spanish UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "es-ES",
+    "native_name": "Español",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

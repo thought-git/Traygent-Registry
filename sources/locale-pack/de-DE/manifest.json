@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "de-DE",
+  "display_name": "German",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "German UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "de-DE",
+    "native_name": "Deutsch",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

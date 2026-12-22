@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "ru-RU",
+  "display_name": "Russian",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "Russian UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "ru-RU",
+    "native_name": "Русский",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

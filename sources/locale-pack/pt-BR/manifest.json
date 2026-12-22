@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "pt-BR",
+  "display_name": "Portuguese (Brazil)",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "Brazilian Portuguese UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "pt-BR",
+    "native_name": "Português (Brasil)",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

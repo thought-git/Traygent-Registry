@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "ko-KR",
+  "display_name": "Korean",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "Korean UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "ko-KR",
+    "native_name": "한국어",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

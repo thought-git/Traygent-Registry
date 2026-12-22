@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "locale-pack",
+  "id": "ja-JP",
+  "display_name": "Japanese",
+  "version": "1.0.1",
+  "author": "Traygent Contributors",
+  "trust_tier": "official",
+  "description": "Japanese UI translation for Traygent",
+  "min_core_version": "0.1.0",
+  "locale": {
+    "code": "ja-JP",
+    "native_name": "日本語",
+    "fallback": "en-US",
+    "strings_file": "strings.json"
+  }
+}

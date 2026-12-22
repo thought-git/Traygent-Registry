@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "updated_at": "unix:1797940924",
+  "components": [
+    {
+      "kind": "agent-adapter",
+      "id": "antigravity",
+      "display_name": "Antigravity",
+      "version": "1.0.1",
+      "author": "Traygent Official",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Google Antigravity PreToolUse / PostToolUse / Stop bridge component"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/antigravity-1.0.1.tgcomp",
+      "sha256": "6d74facf158ee208f716e35eaecf80047b60e9b6351694735fca00fe3acf4cc4",
+      "size_bytes": 285834
+    },
+    {
+      "kind": "agent-adapter",
+      "id": "codex",
+      "display_name": "Codex",
+      "version": "1.0.1",
+      "author": "Traygent Official",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "OpenAI Codex PermissionRequest / PreToolUse / Stop bridge component"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/codex-1.0.1.tgcomp",
+      "sha256": "7a15fcc8fb887a23f32c4bb1e8ad6d7f53d89f246ff90f866cc489d145a41a07",
+      "size_bytes": 286044
+    },
+    {
+      "kind": "locale-pack",
+      "id": "de-DE",
+      "display_name": "German",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "German UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/de-DE-1.0.1.tgcomp",
+      "sha256": "cfea4e453027af33cfeaa0f65ea50f198abb6b585c459fe88c061f9b53921e1f",
+      "size_bytes": 6196
+    },
+    {
+      "kind": "agent-adapter",
+      "id": "deepseek_harness",
+      "display_name": "DeepSeek Harness",
+      "version": "1.0.1",
+      "author": "Traygent Official",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "DeepSeek Harness Cordis native plugin bridge component"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/deepseek_harness-1.0.1.tgcomp",
+      "sha256": "83e6d7cb5a7d209d187d93efe4f930e946ec5db58a5cb9279248479ceeac183f",
+      "size_bytes": 5890
+    },
+    {
+      "kind": "locale-pack",
+      "id": "es-ES",
+      "display_name": "Spanish",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Spanish UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/es-ES-1.0.1.tgcomp",
+      "sha256": "c8b043df1e063c2cbe6cca777eda6f5f18a6637558e759f7f5cab9713e9f5ba0",
+      "size_bytes": 6000
+    },
+    {
+      "kind": "locale-pack",
+      "id": "fr-FR",
+      "display_name": "French",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "French UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/fr-FR-1.0.1.tgcomp",
+      "sha256": "c18e34cdf14e04035c5e1ea66d63b6e64716182d8b352296dda78f16c95136db",
+      "size_bytes": 6172
+    },
+    {
+      "kind": "locale-pack",
+      "id": "it-IT",
+      "display_name": "Italian",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Italian UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/it-IT-1.0.1.tgcomp",
+      "sha256": "48e17ca3cf943e323bf6d57100073c5357a427ea34464551c71d1ec587ff7364",
+      "size_bytes": 5936
+    },
+    {
+      "kind": "locale-pack",
+      "id": "ja-JP",
+      "display_name": "Japanese",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Japanese UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ja-JP-1.0.1.tgcomp",
+      "sha256": "e790d7235525e37ce6eaba124af8f39f4a62fd47dc9fa8640b420e542f66f5ac",
+      "size_bytes": 6729
+    },
+    {
+      "kind": "locale-pack",
+      "id": "ko-KR",
+      "display_name": "Korean",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Korean UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ko-KR-1.0.1.tgcomp",
+      "sha256": "419c3deb4152355f53df8a3fcf3181dae97f121880faae14e9994541d529c9d8",
+      "size_bytes": 6392
+    },
+    {
+      "kind": "locale-pack",
+      "id": "pt-BR",
+      "display_name": "Portuguese (Brazil)",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Brazilian Portuguese UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/pt-BR-1.0.1.tgcomp",
+      "sha256": "5e562b78fa29e7419e836fd155e3c68c4aeadfbc73d0812808f66950b4121ee8",
+      "size_bytes": 5987
+    },
+    {
+      "kind": "locale-pack",
+      "id": "ru-RU",
+      "display_name": "Russian",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Russian UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ru-RU-1.0.1.tgcomp",
+      "sha256": "651a6110edcbd317a34d98a61224e218f8b9d0aea4440a55dcf0ba8379157ac2",
+      "size_bytes": 6993
+    },
+    {
+      "kind": "locale-pack",
+      "id": "zh-TW",
+      "display_name": "Traditional Chinese",
+      "version": "1.0.1",
+      "author": "Traygent Contributors",
+      "trust_tier": "official",
+      "min_core_version": "0.1.0",
+      "protocol_version": 1,
+      "summary": {
+        "en-US": "Traditional Chinese (Taiwan) UI translation for Traygent"
+      },
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/zh-TW-1.0.1.tgcomp",
+      "sha256": "016455c0ecab045d303b765187a7f6a7965aba2542a51cd215c4a20f5e9b9f28",
+      "size_bytes": 6304
+    }
+  ]
+}
