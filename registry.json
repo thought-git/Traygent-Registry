@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "unix:1797940924",
+  "updated_at": "unix:1797944528",
   "components": [
     {
       "kind": "agent-adapter",
@@ -15,8 +15,8 @@
         "en-US": "Google Antigravity PreToolUse / PostToolUse / Stop bridge component"
       },
       "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/antigravity-1.0.1.tgcomp",
-      "sha256": "6d74facf158ee208f716e35eaecf80047b60e9b6351694735fca00fe3acf4cc4",
-      "size_bytes": 285834
+      "sha256": "f4dad70ab43f2b1f049c81c017b84e2ddc298cbcd7803e6749796f61733a8fb8",
+      "size_bytes": 285996
     },
     {
       "kind": "agent-adapter",
@@ -31,8 +31,8 @@
         "en-US": "OpenAI Codex PermissionRequest / PreToolUse / Stop bridge component"
       },
       "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/codex-1.0.1.tgcomp",
-      "sha256": "7a15fcc8fb887a23f32c4bb1e8ad6d7f53d89f246ff90f866cc489d145a41a07",
-      "size_bytes": 286044
+      "sha256": "68904656ca7eef31788ee934306dd9175cefbe2e578343d835354153b74d8b88",
+      "size_bytes": 286194
     },
     {
       "kind": "locale-pack",
@@ -63,8 +63,8 @@
         "en-US": "DeepSeek Harness Cordis native plugin bridge component"
       },
       "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/deepseek_harness-1.0.1.tgcomp",
-      "sha256": "83e6d7cb5a7d209d187d93efe4f930e946ec5db58a5cb9279248479ceeac183f",
-      "size_bytes": 5890
+      "sha256": "de594a90a5402fcb57f81f9c1c184281f0677b5a3854f644fe640d9a78ff3d72",
+      "size_bytes": 6043
     },
     {
       "kind": "locale-pack",
