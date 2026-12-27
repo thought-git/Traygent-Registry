@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "unix:1798356361",
+  "updated_at": "unix:1798358373",
   "components": [
     {
       "kind": "agent-adapter",
@@ -63,8 +63,8 @@
         "en-US": "DeepSeek Harness Cordis native plugin bridge component"
       },
       "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/deepseek_harness-1.0.3.tgcomp",
-      "sha256": "3a7c50c49065d2a84452315a3a7f872fc10e17448059d315d58452f3b9d148aa",
-      "size_bytes": 10835
+      "sha256": "773c097657f678dac24543d8bc5aaee00b269c28ce200f7c4cd7030ae5d94215",
+      "size_bytes": 10904
     },
     {
       "kind": "locale-pack",
