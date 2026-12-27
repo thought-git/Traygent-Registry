@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "unix:1798358373",
+  "updated_at": "unix:1798407579",
   "components": [
     {
       "kind": "agent-adapter",
@@ -31,8 +31,8 @@
         "en-US": "OpenAI Codex PermissionRequest / PreToolUse / Stop bridge component"
       },
       "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/codex-1.0.3.tgcomp",
-      "sha256": "af1c2f29f5accdfb081a00db841bff51cfd44780e1993a2f94c509a27b025db1",
-      "size_bytes": 346321
+      "sha256": "be24f7a432440a4da98805f0670df82842c525394ce852e803c3e4e68c9c39ab",
+      "size_bytes": 348438
     },
     {
       "kind": "locale-pack",
