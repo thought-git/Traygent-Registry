@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "unix:1798407579",
+  "updated_at": "unix:1798545504",
   "components": [
     {
       "kind": "agent-adapter",
       "id": "antigravity",
       "display_name": "Antigravity",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Official",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -14,15 +14,15 @@
       "summary": {
         "en-US": "Google Antigravity PreToolUse / PostToolUse / Stop bridge component"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/antigravity-1.0.3.tgcomp",
-      "sha256": "407bcfc609e27a2f3cb00bd1b6572bbf0c4987b509d658efcf0e127b020d1e75",
-      "size_bytes": 346139
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/antigravity-1.0.4.tgcomp",
+      "sha256": "8f5d9bdaeb6b49b9b97b3d1ba5b4a4c48b26452a21f15bed1eb97ea8c0674ff9",
+      "size_bytes": 348322
     },
     {
       "kind": "agent-adapter",
       "id": "codex",
       "display_name": "Codex",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Official",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -30,15 +30,15 @@
       "summary": {
         "en-US": "OpenAI Codex PermissionRequest / PreToolUse / Stop bridge component"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/codex-1.0.3.tgcomp",
-      "sha256": "be24f7a432440a4da98805f0670df82842c525394ce852e803c3e4e68c9c39ab",
-      "size_bytes": 348438
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/codex-1.0.4.tgcomp",
+      "sha256": "3a179dcbb9077cfd7f0f1997fa10344a8b8ff89d790ad9c3ff3a3860679445c4",
+      "size_bytes": 348420
     },
     {
       "kind": "locale-pack",
       "id": "de-DE",
       "display_name": "German",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -46,15 +46,15 @@
       "summary": {
         "en-US": "German UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/de-DE-1.0.3.tgcomp",
-      "sha256": "d639cc49c472863cc8954ad3a41b4105a945ddd0677e8e182d8258faa7901f2b",
-      "size_bytes": 11042
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/de-DE-1.0.4.tgcomp",
+      "sha256": "403693484bb36d1a26de16dad98748c639a223c9e77db550e4ba7e917c735426",
+      "size_bytes": 11161
     },
     {
       "kind": "agent-adapter",
       "id": "deepseek_harness",
       "display_name": "DeepSeek Harness",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Official",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -62,15 +62,15 @@
       "summary": {
         "en-US": "DeepSeek Harness Cordis native plugin bridge component"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/deepseek_harness-1.0.3.tgcomp",
-      "sha256": "773c097657f678dac24543d8bc5aaee00b269c28ce200f7c4cd7030ae5d94215",
-      "size_bytes": 10904
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/deepseek_harness-1.0.4.tgcomp",
+      "sha256": "72fdcf1638ee5da09b44adfad62b9b4c1b981ba3569fe65fc6554801048c55f4",
+      "size_bytes": 10903
     },
     {
       "kind": "locale-pack",
       "id": "es-ES",
       "display_name": "Spanish",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -78,15 +78,15 @@
       "summary": {
         "en-US": "Spanish UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/es-ES-1.0.3.tgcomp",
-      "sha256": "380d66ee2dcdac34812c294ba051d0de518775f48144e054ded0fbd2a7003d2a",
-      "size_bytes": 10759
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/es-ES-1.0.4.tgcomp",
+      "sha256": "caf1829f9a92c7970ffcf8224deb31b09889b33b1880f6428fd0b490f17979cd",
+      "size_bytes": 10886
     },
     {
       "kind": "locale-pack",
       "id": "fr-FR",
       "display_name": "French",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -94,15 +94,15 @@
       "summary": {
         "en-US": "French UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/fr-FR-1.0.3.tgcomp",
-      "sha256": "a894b5b441bab3c843f3fa201421f71127c896e87c7a7be65b987c3ce655673a",
-      "size_bytes": 11028
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/fr-FR-1.0.4.tgcomp",
+      "sha256": "e8a2397e9c094638d23342d0d9b21356e9e6749315652bc0f1bf2146c990d43b",
+      "size_bytes": 11152
     },
     {
       "kind": "locale-pack",
       "id": "it-IT",
       "display_name": "Italian",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -110,15 +110,15 @@
       "summary": {
         "en-US": "Italian UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/it-IT-1.0.3.tgcomp",
-      "sha256": "4ef03e16a3eb5f6d10f7b869917daaed91d4e2f586c36e6e33be14c2dfe7d665",
-      "size_bytes": 10642
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/it-IT-1.0.4.tgcomp",
+      "sha256": "f33ece4d3080d04e9ab48cd0eddad7c3f14b7ee049dd52e9439cca375d91a11f",
+      "size_bytes": 10764
     },
     {
       "kind": "locale-pack",
       "id": "ja-JP",
       "display_name": "Japanese",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -126,15 +126,15 @@
       "summary": {
         "en-US": "Japanese UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ja-JP-1.0.3.tgcomp",
-      "sha256": "7bc5f1a598bf78b65e22cf9153a1694e769d56ebc39156038d108f260e4d3f17",
-      "size_bytes": 11951
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ja-JP-1.0.4.tgcomp",
+      "sha256": "10388599c03ff59ccad95a68bf69bbb4281e7f3b5998ac9253f2583d47089272",
+      "size_bytes": 12103
     },
     {
       "kind": "locale-pack",
       "id": "ko-KR",
       "display_name": "Korean",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -142,15 +142,15 @@
       "summary": {
         "en-US": "Korean UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ko-KR-1.0.3.tgcomp",
-      "sha256": "85c1abf62995f23311257e14a6a0642222f0a1ae4939f0b592f9f1dab9b6e3bd",
-      "size_bytes": 11364
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ko-KR-1.0.4.tgcomp",
+      "sha256": "7a6a4e6625cd73b4a2a62855efe1d999096889de9f3da0608cc5e324fed10b46",
+      "size_bytes": 11500
     },
     {
       "kind": "theme-pack",
       "id": "midnight_aurora",
       "display_name": "极光午夜 · Midnight Aurora",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Official",
       "trust_tier": "official",
       "min_core_version": "1.0.2",
@@ -158,15 +158,15 @@
       "summary": {
         "en-US": "Deep midnight navy canvas with aurora cyan highlights (official theme-pack demo)"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/midnight_aurora-1.0.3.tgcomp",
-      "sha256": "858ecef1e6bcfa603f82ce4b4442b15deba3f49734100dd88384874d548d79db",
-      "size_bytes": 2636
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/midnight_aurora-1.0.4.tgcomp",
+      "sha256": "7b578fcd9939bdc9ac8f98069494c293a8ec9b8fbedea02df9007675cf377ff6",
+      "size_bytes": 2637
     },
     {
       "kind": "locale-pack",
       "id": "pt-BR",
       "display_name": "Portuguese (Brazil)",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -174,15 +174,15 @@
       "summary": {
         "en-US": "Brazilian Portuguese UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/pt-BR-1.0.3.tgcomp",
-      "sha256": "1a055233986d41d498bd60ea8413c791567a81084f2382c96f75aafaea9a3dff",
-      "size_bytes": 10718
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/pt-BR-1.0.4.tgcomp",
+      "sha256": "a6a47d99a94533ec15c3cfaebcc667d50916975941cd1b14c93bdd7d4de02e45",
+      "size_bytes": 10852
     },
     {
       "kind": "locale-pack",
       "id": "ru-RU",
       "display_name": "Russian",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -190,15 +190,15 @@
       "summary": {
         "en-US": "Russian UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ru-RU-1.0.3.tgcomp",
-      "sha256": "76f100f054867fab055dc1cf671e743ce3400454d76ce7d16c6d5e138405b669",
-      "size_bytes": 12345
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/ru-RU-1.0.4.tgcomp",
+      "sha256": "7124ce805e9d6b084d796f880c197b37966382c4b7cb0d9b36eba257d06b0439",
+      "size_bytes": 12482
     },
     {
       "kind": "extension-pack",
       "id": "turn_summary_logger",
       "display_name": "对话完成日报 · Turn Logger",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Official",
       "trust_tier": "official",
       "min_core_version": "1.0.2",
@@ -206,15 +206,15 @@
       "summary": {
         "en-US": "Appends a Markdown summary (agent, project, turn usage & remaining quota) on every completed turn"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/turn_summary_logger-1.0.3.tgcomp",
-      "sha256": "3fdbc9939f8526cbd0212bf8bf5e21bdf9eda038f9f7c95b2f73ad9d3a384779",
-      "size_bytes": 2975
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/turn_summary_logger-1.0.4.tgcomp",
+      "sha256": "6788483ba8fd46ae3764a77469310ec65857b5e21243f4974b600d9ff0b72892",
+      "size_bytes": 2976
     },
     {
       "kind": "locale-pack",
       "id": "zh-TW",
       "display_name": "Traditional Chinese",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Traygent Contributors",
       "trust_tier": "official",
       "min_core_version": "0.1.0",
@@ -222,9 +222,9 @@
       "summary": {
         "en-US": "Traditional Chinese (Taiwan) UI translation for Traygent"
       },
-      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/zh-TW-1.0.3.tgcomp",
-      "sha256": "36ae298dd9745a5630a03d457687d25d0007be08fd575b6c8e26dbad29082abd",
-      "size_bytes": 11567
+      "download_url": "https://raw.githubusercontent.com/thought-git/Traygent-Registry/main/packages/zh-TW-1.0.4.tgcomp",
+      "sha256": "6100608de9cb66dfc57447dd93887380480f945a632c36088cf35e49574582bd",
+      "size_bytes": 11719
     }
   ]
 }
